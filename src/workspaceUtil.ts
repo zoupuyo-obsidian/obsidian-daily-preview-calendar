@@ -11,6 +11,13 @@ export function isMainAreaLeaf(leaf: WorkspaceLeaf, workspace: Workspace): boole
 
 export type OpenTarget = 'main' | 'tab';
 
+export function openFileInLeaf(
+	leaf: WorkspaceLeaf,
+	file: import('obsidian').TFile,
+): Promise<void> {
+	return leaf.openFile(file);
+}
+
 export function openFileInWorkspace(
 	app: App,
 	file: import('obsidian').TFile,

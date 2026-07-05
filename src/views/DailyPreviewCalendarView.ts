@@ -386,7 +386,7 @@ export class DailyPreviewCalendarView extends ItemView {
 			this.hoverPreview.hide();
 			const inMain = isMainAreaLeaf(this.leaf, this.app.workspace);
 			void openOrCreateDailyNote(this.app, date, {
-				target: inMain ? 'tab' : 'main',
+				...(inMain ? { leaf: this.leaf } : { target: 'main' as const }),
 				noticeCreateFailed: this.L('createNoteFailed'),
 			});
 		};

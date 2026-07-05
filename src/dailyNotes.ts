@@ -1,4 +1,4 @@
-import { App, Notice, TFile, moment } from 'obsidian';
+import { App, Notice, TFile, WorkspaceLeaf, moment } from 'obsidian';
 import {
 	appHasDailyNotesPluginLoaded,
 	createDailyNote,
@@ -8,7 +8,11 @@ import {
 } from 'obsidian-daily-notes-interface';
 import { extractPreviewItems, type PreviewItem } from './previewContent';
 import type { DailyPreviewCalendarSettings } from './settings';
-import { openFileInWorkspace, type OpenTarget } from './workspaceUtil';
+import {
+	openFileInLeaf,
+	openFileInWorkspace,
+	type OpenTarget,
+} from './workspaceUtil';
 
 export interface DailyNotesConfig {
 	folder: string;
@@ -49,7 +53,11 @@ export function getAllDailyNotesMap(): Record<string, TFile> {
 export async function openOrCreateDailyNote(
 	app: App,
 	date: moment.Moment,
-	options: { target?: OpenTarget; noticeCreateFailed?: string } = {},
+	options: {
+		target?: OpenTarget;
+		leaf?: WorkspaceLeaf;
+		noticeCreateFailed?: string;
+	} = {},
 ): Promise<TFile | null> {
 	if (!isDailyNotesAvailable()) {
 		new Notice(
@@ -72,7 +80,11 @@ export async function openOrCreateDailyNote(
 		}
 	}
 
-	await openFileInWorkspace(app, file, options.target ?? 'main');
+	if (options.leaf) {
+		await openFileInLeaf(options.leaf, file);
+	} else {
+		await openFileInWorkspace(app, file, options.target ?? 'main');
+	}
 	return file;
 }
 
