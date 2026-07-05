@@ -79,6 +79,10 @@ Upload `main.js`, `manifest.json`, and `styles.css` to a GitHub release whose ta
 - **Section rules**: Markdown heading line including `#` markers (e.g. `## Tasks`)
 - **Hover / long-press preview**: disable if you prefer cells only
 
+## Feedback & support
+
+Bug reports and feature requests: [GitHub Issues](https://github.com/zoupuyo-obsidian/obsidian-daily-preview-calendar/issues). Please include steps to reproduce, your Obsidian version, and the plugin version.
+
 ## License
 
 0-BSD (see [LICENSE](LICENSE)).
@@ -102,3 +106,7 @@ Daily notes の保存場所・日付形式はコアプラグインの設定に�
 - コアプラグイン **Daily notes** を有効にすること
 
 Obsidian のバージョンによって取得するプラグインバージョンが変わります。コミュニティプラグインの更新では `versions.json` に基づき、お使いの Obsidian に合ったビルドが自動的に選ばれます。**奇数バージョン**（1.0.3, 1.0.5, 1.0.7 …）は **Obsidian 1.7.2〜1.12.x** 向け、**偶数バージョン**（1.0.2, 1.0.4, 1.0.6 …）は **Obsidian 1.13.0 以降**向けです。初期の **1.0.0** / **1.0.1** は 1.7.2+ のみです。**1.0.2** / **1.0.3** 以降が上記の奇数・偶数の二系統リリースになります。
+
+### フィードバック・お問い合わせ
+
+バグ報告・機能要望は [GitHub Issues](https://github.com/zoupuyo-obsidian/obsidian-daily-preview-calendar/issues) で受け付けています。再現手順・Obsidian のバージョン・プラグインのバージョンを記載してください。
