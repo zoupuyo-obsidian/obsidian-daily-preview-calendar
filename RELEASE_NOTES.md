@@ -1,3 +1,12 @@
+## Daily Preview Calendar 1.0.12
+
+- Open daily note in the same tab when the calendar is in the main area (click / Open daily note). Sidebar view still opens in the main area. **Open in new tab** unchanged.
+- Requires Obsidian 1.13.0+.
+
+## Daily Preview Calendar 1.0.11
+
+- Same open-in-same-tab behavior as 1.0.12 for Obsidian 1.7.2 through 1.12.x.
+
 ## Daily Preview Calendar 1.0.10
 
 - Fix CI/lint: replace deprecated `activeLeaf` with `getActiveViewOfType`.

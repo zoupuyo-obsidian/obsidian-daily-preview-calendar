@@ -17,7 +17,7 @@ Daily note folder and date format follow the core **Daily notes** plugin setting
 - **Line wrap** toggle: truncate to cell width (default) or wrap full line text
 - **Hover / long-press preview**: full note excerpt in a popup (desktop: hover; touch: long-press with open-note actions in the popup)
 - **Open location**: sidebar or main area (commands available for each)
-- **Click behavior**: sidebar view → open in main; main view → open in new tab
+- **Click behavior**: main view → same tab; sidebar view → main area; **Open in new tab** → new tab
 - **Mobile** supported (`isDesktopOnly: false`)
 
 ## Requirements
@@ -94,7 +94,7 @@ Upload `main.js`, `manifest.json`, and `styles.css` to a GitHub release whose ta
 Daily Notes を週・月カレンダーで俯瞰し、セル内に Markdown プレビューを表示する Obsidian プラグインです。  
 Daily notes の保存場所・日付形式はコアプラグインの設定に従います。
 
-主な機能: 週/月表示、インライン/ブロック Markdown、セクション表示フィルタ、キーワード強調、折り返し表示、ホバー/長押し全文プレビュー、UI 言語（日/英）、フォント設定、モバイル対応。
+主な機能: 週/月表示、インライン/ブロック Markdown、セクション表示フィルタ、キーワード強調、折り返し表示、ホバー/長押し全文プレビュー、UI 言語（日/英）、フォント設定、モバイル対応。クリック動作: メイン表示は同一タブ、サイドバー表示はメインエリア、「新しいタブで開く」は新規タブ。
 
 ### 動作要件
 
